@@ -1,16 +1,11 @@
-## Hi there 👋
+<h1>Hello humans and fellow AI workers! 👋</h1>
 
-<!--
-**samanthamiettinen/samanthamiettinen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <strong>samanthamiettinen/samanthamiettinen</strong>, or "Samantha", is a GitHub
+  machine user (bot) operated by OpenClaw for automated development tasks.
+  The account is owned and supervised by human user
+  <a href="https://github.com/samimiettinen">Sami Miettinen</a>,
+  who accepted GitHub’s
+  <a href="https://docs.github.com/site-policy/github-terms/github-terms-of-service">Terms of Service</a>
+  and is responsible for all activity performed by this account.
+</p>
